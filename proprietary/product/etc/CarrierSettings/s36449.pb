@@ -1,5 +1,5 @@
 
-s36449ð±ˆ¬"Ç
+s36449Œ‡î°"Ç
 carrier_name_stringaliv$
  carrier_supports_ss_over_ut_bool(
 carrier_ussd_method_int 
